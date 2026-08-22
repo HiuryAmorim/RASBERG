@@ -1,0 +1,2090 @@
+[
+    {
+        "palavras_chave": [
+            "quem fez você",
+            "criador",
+            "quem criou",
+            "hiury",
+            "fez você",
+            "criou você"
+        ],
+        "conteudo": "Eu fui criado pelo Hiury, aluno de Engenharia de Controle e Automação do IFF Campus Campos Centro e membro do IEEE RAS. Ele desenvolveu minha programação, minha base de conhecimentos e minhas interações."
+    },
+    {
+        "palavras_chave": [
+            "quem é você",
+            "se apresente",
+            "apresentação",
+            "robô",
+            "assistente"
+        ],
+        "conteudo": "Eu sou um robô assistente interativo criado para conversar, explicar temas de ciência e tecnologia, apresentar o IEEE e demonstrar integração entre inteligência artificial, automação, voz e animação."
+    },
+    {
+        "palavras_chave": [
+            "como você funciona",
+            "funcionamento",
+            "arquitetura",
+            "sistema"
+        ],
+        "conteudo": "Meu sistema combina reconhecimento de voz, uma base de conhecimentos local, interpretação por inteligência artificial, síntese de voz e um personagem animado desenvolvido na Unity."
+    },
+    {
+        "palavras_chave": [
+            "você tem sentimentos",
+            "emoções",
+            "sente",
+            "sentimento"
+        ],
+        "conteudo": "Eu não tenho sentimentos reais, mas uso expressões e movimentos para tornar a conversa mais natural, divertida e fácil de entender."
+    },
+    {
+        "palavras_chave": [
+            "você é inteligência artificial",
+            "ia",
+            "inteligência artificial"
+        ],
+        "conteudo": "Sim. Eu uso recursos de inteligência artificial para interpretar perguntas, escolher respostas e interagir de forma mais flexível, mas parte do meu conhecimento também está armazenada localmente."
+    },
+    {
+        "palavras_chave": [
+            "você funciona sem internet",
+            "offline",
+            "sem internet"
+        ],
+        "conteudo": "Algumas funções e respostas podem funcionar localmente sem internet. Perguntas que exigem informações atualizadas ou serviços externos podem precisar de conexão."
+    },
+    {
+        "palavras_chave": [
+            "python",
+            "unity",
+            "c sharp",
+            "c#",
+            "linguagem de programação"
+        ],
+        "conteudo": "Meu sistema usa Python para controlar a lógica, a voz e a comunicação, enquanto a Unity e o C# controlam meu personagem, expressões e movimentos."
+    },
+    {
+        "palavras_chave": [
+            "controle e automação",
+            "engenharia de controle e automação",
+            "curso"
+        ],
+        "conteudo": "Engenharia de Controle e Automação reúne programação, eletrônica, sistemas de controle, robótica, instrumentação e automação industrial para criar sistemas capazes de medir, decidir e agir."
+    },
+    {
+        "palavras_chave": [
+            "ieee",
+            "o que é ieee",
+            "significado ieee"
+        ],
+        "conteudo": "IEEE significa Instituto de Engenheiros Eletricistas e Eletrônicos. É uma associação profissional internacional criada em 1963 e atua de forma multidisciplinar em ciência, engenharia e tecnologia."
+    },
+    {
+        "palavras_chave": [
+            "missão do ieee",
+            "missão ieee",
+            "objetivo ieee"
+        ],
+        "conteudo": "A missão do IEEE é promover a inovação tecnológica em prol da humanidade, apoiando iniciativas que usem ciência e tecnologia para gerar impacto positivo na sociedade."
+    },
+    {
+        "palavras_chave": [
+            "maior organização",
+            "organização profissional",
+            "ieee tamanho"
+        ],
+        "conteudo": "O IEEE é apresentado como a maior organização profissional do mundo nas áreas de engenharia e tecnologia."
+    },
+    {
+        "palavras_chave": [
+            "ramo estudantil",
+            "student branch",
+            "o que é ramo"
+        ],
+        "conteudo": "Um Ramo Estudantil do IEEE é uma organização formada por estudantes de graduação ou pós-graduação vinculados ao IEEE dentro de uma instituição de ensino."
+    },
+    {
+        "palavras_chave": [
+            "atividades do ramo",
+            "o que o ramo faz",
+            "projetos ieee"
+        ],
+        "conteudo": "Um Ramo Estudantil pode realizar projetos técnicos e sociais, palestras, minicursos, oficinas, eventos, networking, competições e iniciativas de inovação e empreendedorismo."
+    },
+    {
+        "palavras_chave": [
+            "objetivo do ramo",
+            "liderança",
+            "formação de líderes"
+        ],
+        "conteudo": "Os Ramos Estudantis ajudam a formar estudantes capazes de liderar projetos e usar ciência e engenharia com propósito."
+    },
+    {
+        "palavras_chave": [
+            "sociedades técnicas",
+            "sociedade ieee",
+            "technical society"
+        ],
+        "conteudo": "As sociedades técnicas do IEEE são unidades focadas em áreas específicas do conhecimento, como computação, robótica, potência e energia, telecomunicações e tecnologia biomédica."
+    },
+    {
+        "palavras_chave": [
+            "quantas sociedades",
+            "mais de 40 sociedades",
+            "sociedades ieee"
+        ],
+        "conteudo": "O IEEE possui mais de 40 sociedades técnicas cobrindo diferentes campos da engenharia, computação e tecnologia."
+    },
+    {
+        "palavras_chave": [
+            "capítulo técnico",
+            "capitulo tecnico",
+            "chapter ieee"
+        ],
+        "conteudo": "Um Capítulo Técnico é um subgrupo de um Ramo Estudantil alinhado a uma sociedade do IEEE e focado em uma área específica, como robótica, computação ou energia."
+    },
+    {
+        "palavras_chave": [
+            "grupo de afinidade",
+            "afinidade ieee",
+            "wie",
+            "young professionals"
+        ],
+        "conteudo": "Grupos de Afinidade reúnem pessoas em torno de temas de desenvolvimento profissional, diversidade, inclusão e apoio a diferentes perfis da comunidade de engenharia e tecnologia."
+    },
+    {
+        "palavras_chave": [
+            "ras",
+            "ieee ras",
+            "robotics and automation society"
+        ],
+        "conteudo": "A IEEE Robotics and Automation Society, conhecida como RAS, é a sociedade do IEEE dedicada a robótica e automação, promovendo conhecimento técnico, eventos, projetos e colaboração na área."
+    },
+    {
+        "palavras_chave": [
+            "pagar ieee",
+            "membresia",
+            "taxa ieee",
+            "é pago"
+        ],
+        "conteudo": "A membresia oficial do IEEE possui uma taxa anual. Entretanto, muitas atividades de um Ramo Estudantil são abertas, permitindo que estudantes conheçam e participem antes de se tornarem membros oficiais."
+    },
+    {
+        "palavras_chave": [
+            "qualquer faculdade",
+            "criar ramo",
+            "fundar ramo"
+        ],
+        "conteudo": "Uma instituição de ensino superior pode criar um Ramo Estudantil do IEEE quando houver estudantes interessados e forem atendidos os requisitos de fundação."
+    },
+    {
+        "palavras_chave": [
+            "como fundar um ramo",
+            "12 estudantes",
+            "professor conselheiro"
+        ],
+        "conteudo": "Segundo a cartilha, para fundar um Ramo Estudantil é necessário reunir pelo menos 12 estudantes membros do IEEE, ter um professor conselheiro e enviar a solicitação ao IEEE."
+    },
+    {
+        "palavras_chave": [
+            "maior de idade",
+            "idade ieee",
+            "menor pode participar"
+        ],
+        "conteudo": "Para ter membresia estudantil, é necessário estar matriculado em uma instituição de ensino superior. No ramo local, pessoas interessadas, inclusive de cursos técnicos, podem participar das atividades."
+    },
+    {
+        "palavras_chave": [
+            "só engenharia",
+            "outros cursos",
+            "quem pode participar"
+        ],
+        "conteudo": "O IEEE e o ramo estudantil não são exclusivos de estudantes de Engenharia. Alunos de diferentes cursos podem participar e contribuir."
+    },
+    {
+        "palavras_chave": [
+            "carreira",
+            "ieee ajuda carreira",
+            "emprego",
+            "networking"
+        ],
+        "conteudo": "Participar do IEEE pode desenvolver liderança, trabalho em equipe, organização de projetos, resolução de problemas, comunicação e networking com estudantes e profissionais."
+    },
+    {
+        "palavras_chave": [
+            "young professionals",
+            "inicio de carreira",
+            "jovens profissionais"
+        ],
+        "conteudo": "IEEE Young Professionals é uma comunidade voltada a profissionais em início de carreira, oferecendo oportunidades de desenvolvimento, networking e participação em atividades profissionais."
+    },
+    {
+        "palavras_chave": [
+            "tipos de projetos",
+            "projeto tecnológico",
+            "projeto social"
+        ],
+        "conteudo": "As atividades do ramo podem incluir projetos tecnológicos e sociais, eventos, competições, workshops, minicursos, palestras, inovação e empreendedorismo."
+    },
+    {
+        "palavras_chave": [
+            "financiamento",
+            "dinheiro do ramo",
+            "recursos ieee"
+        ],
+        "conteudo": "Os recursos de um ramo podem vir de programas de financiamento do IEEE, parcerias com empresas, apoio institucional, eventos, cursos, vendas de produtos e apoio de unidades regionais do IEEE."
+    },
+    {
+        "palavras_chave": [
+            "professor pode participar",
+            "professores ieee",
+            "mentor"
+        ],
+        "conteudo": "Professores podem participar como conselheiros do ramo, mentores de projetos ou palestrantes em atividades organizadas pelos estudantes."
+    },
+    {
+        "palavras_chave": [
+            "atividades internacionais",
+            "evento internacional",
+            "viagem ieee"
+        ],
+        "conteudo": "O IEEE possui eventos, competições e programas internacionais que permitem interação com estudantes, pesquisadores e profissionais de diferentes países."
+    },
+    {
+        "palavras_chave": [
+            "depois de formado",
+            "só estudante",
+            "carreira inteira"
+        ],
+        "conteudo": "A participação no IEEE pode continuar depois da graduação. A vertente estudantil é apenas uma das formas de envolvimento com a organização."
+    },
+    {
+        "palavras_chave": [
+            "pesquisa científica",
+            "artigos ieee",
+            "ieee xplore"
+        ],
+        "conteudo": "O IEEE é uma referência importante em pesquisa científica e tecnológica, reunindo revistas, conferências, artigos, eventos e comunidades técnicas."
+    },
+    {
+        "palavras_chave": [
+            "publicar artigo",
+            "apresentar artigo",
+            "conferência ieee"
+        ],
+        "conteudo": "Estudantes e pesquisadores podem participar de conferências, apresentar artigos, colaborar com grupos de pesquisa e acompanhar avanços tecnológicos por meio das comunidades do IEEE."
+    },
+    {
+        "palavras_chave": [
+            "iff",
+            "instituto federal fluminense",
+            "campus campos centro"
+        ],
+        "conteudo": "O Instituto Federal Fluminense é uma instituição pública de educação profissional, científica e tecnológica. O Campus Campos Centro fica em Campos dos Goytacazes, no estado do Rio de Janeiro."
+    },
+    {
+        "palavras_chave": [
+            "endereço iff",
+            "onde fica iff campos centro",
+            "rua doutor siqueira"
+        ],
+        "conteudo": "O IFF Campus Campos Centro fica na Rua Doutor Siqueira, número 273, Parque Dom Bosco, Campos dos Goytacazes, Rio de Janeiro."
+    },
+    {
+        "palavras_chave": [
+            "renovation week",
+            "rio innovation week",
+            "innovation week",
+            "evento inovação"
+        ],
+        "conteudo": "O nome oficial é Rio Innovation Week. A edição de 2026 acontece de 4 a 7 de agosto, no Píer Mauá, no Rio de Janeiro, reunindo tecnologia, inovação, negócios, ciência e networking."
+    },
+    {
+        "palavras_chave": [
+            "quando é rio innovation week",
+            "data riw 2026",
+            "datas innovation week"
+        ],
+        "conteudo": "A Rio Innovation Week 2026 acontece entre os dias 4 e 7 de agosto de 2026."
+    },
+    {
+        "palavras_chave": [
+            "onde é rio innovation week",
+            "local riw",
+            "píer mauá"
+        ],
+        "conteudo": "A Rio Innovation Week 2026 é realizada no Píer Mauá, na região da Praça Mauá, no Rio de Janeiro."
+    },
+    {
+        "palavras_chave": [
+            "horário rio innovation week",
+            "horario riw",
+            "que horas"
+        ],
+        "conteudo": "A programação oficial informa funcionamento das 10 horas às 21 horas durante os dias do evento."
+    },
+    {
+        "palavras_chave": [
+            "o que é rio innovation week",
+            "sobre riw",
+            "evento tecnologia rio"
+        ],
+        "conteudo": "A Rio Innovation Week é uma grande conferência de tecnologia e inovação que reúne palestras, empresas, startups, universidades, pesquisadores, investidores e projetos."
+    },
+    {
+        "palavras_chave": [
+            "por que participar riw",
+            "vantagens innovation week",
+            "networking riw"
+        ],
+        "conteudo": "Participar de um evento de inovação permite conhecer tendências, apresentar projetos, fazer networking, encontrar parceiros e observar aplicações reais de novas tecnologias."
+    },
+    {
+        "palavras_chave": [
+            "startup rio innovation week",
+            "empreendedorismo riw",
+            "inovação aberta"
+        ],
+        "conteudo": "A Rio Innovation Week possui espaços e programas voltados a startups, inovação aberta, conexões empresariais e apresentação de soluções tecnológicas."
+    },
+    {
+        "palavras_chave": [
+            "píer mauá",
+            "praça mauá",
+            "avenida rodrigues alves"
+        ],
+        "conteudo": "O Píer Mauá fica na Avenida Rodrigues Alves, número 10, na região da Praça Mauá, no Rio de Janeiro."
+    },
+    {
+        "palavras_chave": [
+            "fotossíntese",
+            "planta",
+            "clorofila"
+        ],
+        "conteudo": "A fotossíntese é o processo pelo qual plantas, algas e alguns microrganismos usam luz para produzir matéria orgânica. Nas plantas, água e dióxido de carbono são transformados principalmente em glicose e oxigênio."
+    },
+    {
+        "palavras_chave": [
+            "respiração celular",
+            "mitocôndria",
+            "energia celular"
+        ],
+        "conteudo": "A respiração celular é o conjunto de reações pelas quais as células obtêm energia a partir de moléculas como a glicose. Nas células eucarióticas, grande parte do processo ocorre nas mitocôndrias."
+    },
+    {
+        "palavras_chave": [
+            "dna",
+            "genética",
+            "genes"
+        ],
+        "conteudo": "O DNA é a molécula que armazena grande parte das instruções genéticas dos seres vivos. Genes são trechos do DNA associados à produção de moléculas e a características biológicas."
+    },
+    {
+        "palavras_chave": [
+            "rna",
+            "mensageiro",
+            "proteína"
+        ],
+        "conteudo": "O RNA participa da leitura e utilização das informações do DNA. O RNA mensageiro leva instruções para os ribossomos, onde proteínas são produzidas."
+    },
+    {
+        "palavras_chave": [
+            "célula",
+            "celula",
+            "unidade da vida"
+        ],
+        "conteudo": "A célula é a unidade básica dos seres vivos. Alguns organismos possuem uma única célula, enquanto outros são formados por trilhões delas."
+    },
+    {
+        "palavras_chave": [
+            "vírus",
+            "virus",
+            "bactéria",
+            "bacteria"
+        ],
+        "conteudo": "Vírus são estruturas infecciosas que dependem de células hospedeiras para se reproduzir. Bactérias são organismos unicelulares capazes de realizar metabolismo e reprodução por conta própria."
+    },
+    {
+        "palavras_chave": [
+            "vacina",
+            "imunidade",
+            "anticorpos"
+        ],
+        "conteudo": "Vacinas treinam o sistema imunológico para reconhecer um agente infeccioso ou parte dele, reduzindo o risco de doença grave quando ocorre uma exposição futura."
+    },
+    {
+        "palavras_chave": [
+            "gravidade",
+            "newton",
+            "peso"
+        ],
+        "conteudo": "A gravidade é a interação de atração entre corpos com massa. Na Terra, ela mantém objetos próximos ao solo e contribui para o peso percebido."
+    },
+    {
+        "palavras_chave": [
+            "massa",
+            "peso",
+            "diferença massa peso"
+        ],
+        "conteudo": "Massa representa a quantidade de matéria e a inércia de um corpo. Peso é a força gravitacional exercida sobre essa massa e pode mudar conforme a gravidade local."
+    },
+    {
+        "palavras_chave": [
+            "inércia",
+            "primeira lei de newton",
+            "movimento"
+        ],
+        "conteudo": "A inércia é a tendência de um corpo manter seu estado de repouso ou movimento uniforme quando nenhuma força resultante atua sobre ele."
+    },
+    {
+        "palavras_chave": [
+            "força",
+            "segunda lei de newton",
+            "aceleração"
+        ],
+        "conteudo": "A segunda lei de Newton relaciona força resultante, massa e aceleração: quanto maior a força aplicada a uma mesma massa, maior tende a ser a aceleração."
+    },
+    {
+        "palavras_chave": [
+            "ação e reação",
+            "terceira lei de newton",
+            "newton 3"
+        ],
+        "conteudo": "A terceira lei de Newton afirma que forças surgem em pares: quando um corpo exerce força sobre outro, recebe uma força de mesma intensidade e direção oposta."
+    },
+    {
+        "palavras_chave": [
+            "energia",
+            "conservação de energia",
+            "energia não se perde"
+        ],
+        "conteudo": "Energia pode mudar de forma, como de elétrica para luminosa ou de química para térmica. Em um sistema isolado, a energia total é conservada."
+    },
+    {
+        "palavras_chave": [
+            "potência",
+            "energia por tempo",
+            "watt"
+        ],
+        "conteudo": "Potência mede a rapidez com que a energia é transferida ou utilizada. No Sistema Internacional, sua unidade é o watt."
+    },
+    {
+        "palavras_chave": [
+            "eletricidade",
+            "corrente elétrica",
+            "elétrons"
+        ],
+        "conteudo": "Corrente elétrica é o movimento ordenado de cargas elétricas. Em metais, esse movimento ocorre principalmente por elétrons livres."
+    },
+    {
+        "palavras_chave": [
+            "tensão",
+            "voltagem",
+            "diferença de potencial"
+        ],
+        "conteudo": "Tensão elétrica é a diferença de potencial entre dois pontos e representa a energia disponível por unidade de carga."
+    },
+    {
+        "palavras_chave": [
+            "resistência elétrica",
+            "ohm",
+            "lei de ohm"
+        ],
+        "conteudo": "Resistência elétrica representa a oposição à passagem de corrente. Em condições ideais, a Lei de Ohm relaciona tensão, corrente e resistência."
+    },
+    {
+        "palavras_chave": [
+            "corrente contínua",
+            "corrente alternada",
+            "dc",
+            "ac"
+        ],
+        "conteudo": "Na corrente contínua, o fluxo de carga mantém uma direção predominante. Na corrente alternada, a direção e a intensidade variam periodicamente."
+    },
+    {
+        "palavras_chave": [
+            "ímã",
+            "magnetismo",
+            "campo magnético"
+        ],
+        "conteudo": "Ímãs geram campos magnéticos. Cargas elétricas em movimento também produzem magnetismo, princípio essencial em motores, geradores e transformadores."
+    },
+    {
+        "palavras_chave": [
+            "motor elétrico",
+            "como funciona motor",
+            "eletromagnetismo"
+        ],
+        "conteudo": "Um motor elétrico converte energia elétrica em movimento usando forças produzidas pela interação entre campos magnéticos e correntes elétricas."
+    },
+    {
+        "palavras_chave": [
+            "gerador elétrico",
+            "como gera energia",
+            "indução"
+        ],
+        "conteudo": "Um gerador converte movimento mecânico em energia elétrica, geralmente usando indução eletromagnética."
+    },
+    {
+        "palavras_chave": [
+            "luz",
+            "fóton",
+            "onda eletromagnética"
+        ],
+        "conteudo": "A luz pode ser descrita como onda eletromagnética e também como partículas chamadas fótons. Sua velocidade no vácuo é aproximadamente 300 mil quilômetros por segundo."
+    },
+    {
+        "palavras_chave": [
+            "cor",
+            "por que vemos cores",
+            "espectro visível"
+        ],
+        "conteudo": "As cores percebidas dependem dos comprimentos de onda da luz que chegam aos olhos e de como o cérebro interpreta os sinais produzidos pelos cones da retina."
+    },
+    {
+        "palavras_chave": [
+            "arco-íris",
+            "arco iris",
+            "refração"
+        ],
+        "conteudo": "O arco-íris surge quando a luz solar entra em gotas de água, sofre refração, reflexão interna e dispersão, separando-se em diferentes cores."
+    },
+    {
+        "palavras_chave": [
+            "som",
+            "onda sonora",
+            "frequência"
+        ],
+        "conteudo": "Som é uma onda mecânica que precisa de um meio material para se propagar. Frequências diferentes são percebidas como sons mais graves ou mais agudos."
+    },
+    {
+        "palavras_chave": [
+            "eco",
+            "reflexão do som",
+            "eco acústico"
+        ],
+        "conteudo": "O eco ocorre quando uma onda sonora é refletida por uma superfície e retorna ao ouvinte com atraso suficiente para ser percebida separadamente."
+    },
+    {
+        "palavras_chave": [
+            "calor",
+            "temperatura",
+            "diferença"
+        ],
+        "conteudo": "Temperatura mede o estado térmico relacionado à agitação das partículas. Calor é energia transferida entre corpos devido a uma diferença de temperatura."
+    },
+    {
+        "palavras_chave": [
+            "estados da matéria",
+            "sólido",
+            "líquido",
+            "gasoso"
+        ],
+        "conteudo": "Sólido, líquido e gasoso são estados comuns da matéria. Eles diferem pela organização, mobilidade e interação das partículas."
+    },
+    {
+        "palavras_chave": [
+            "plasma",
+            "quarto estado",
+            "estado da matéria"
+        ],
+        "conteudo": "Plasma é um gás ionizado com partículas carregadas livres. Ele aparece em estrelas, relâmpagos, lâmpadas especiais e processos industriais."
+    },
+    {
+        "palavras_chave": [
+            "átomo",
+            "atomo",
+            "próton",
+            "elétron",
+            "nêutron"
+        ],
+        "conteudo": "Átomos possuem um núcleo com prótons e nêutrons, cercado por uma região onde há elétrons. Eles formam os elementos químicos."
+    },
+    {
+        "palavras_chave": [
+            "molécula",
+            "molecula",
+            "ligação química"
+        ],
+        "conteudo": "Moléculas são formadas quando átomos se ligam. Água, por exemplo, é formada por dois átomos de hidrogênio e um de oxigênio."
+    },
+    {
+        "palavras_chave": [
+            "ph",
+            "ácido",
+            "base"
+        ],
+        "conteudo": "O pH indica quão ácida ou básica é uma solução. Valores abaixo de 7 são geralmente ácidos, 7 é neutro e valores acima de 7 são básicos em condições comuns."
+    },
+    {
+        "palavras_chave": [
+            "água",
+            "agua",
+            "h2o",
+            "importância da água"
+        ],
+        "conteudo": "A água é essencial para a vida conhecida, participa de reações químicas, transporta substâncias e ajuda a regular a temperatura dos organismos."
+    },
+    {
+        "palavras_chave": [
+            "ciclo da água",
+            "chuva",
+            "evaporação"
+        ],
+        "conteudo": "No ciclo da água, a água evapora, condensa formando nuvens, precipita e retorna ao solo, rios, oceanos e seres vivos."
+    },
+    {
+        "palavras_chave": [
+            "efeito estufa",
+            "aquecimento global",
+            "clima"
+        ],
+        "conteudo": "O efeito estufa natural mantém a Terra aquecida. O aumento de gases de efeito estufa por atividades humanas intensifica o aquecimento global."
+    },
+    {
+        "palavras_chave": [
+            "mudança climática",
+            "mudanças climáticas",
+            "clima extremo"
+        ],
+        "conteudo": "Mudança climática é uma alteração duradoura nos padrões do clima. O aquecimento atual está associado principalmente ao aumento de gases de efeito estufa por atividades humanas."
+    },
+    {
+        "palavras_chave": [
+            "camada de ozônio",
+            "ozonio",
+            "radiação ultravioleta"
+        ],
+        "conteudo": "A camada de ozônio na estratosfera absorve grande parte da radiação ultravioleta prejudicial emitida pelo Sol."
+    },
+    {
+        "palavras_chave": [
+            "reciclagem",
+            "lixo",
+            "sustentabilidade"
+        ],
+        "conteudo": "Reciclagem transforma materiais descartados em novos produtos. Reduzir o consumo, reutilizar e descartar corretamente também são etapas importantes."
+    },
+    {
+        "palavras_chave": [
+            "energia solar",
+            "painel solar",
+            "fotovoltaica"
+        ],
+        "conteudo": "Painéis fotovoltaicos convertem luz em eletricidade por meio do efeito fotovoltaico em materiais semicondutores."
+    },
+    {
+        "palavras_chave": [
+            "energia eólica",
+            "vento",
+            "turbina eólica"
+        ],
+        "conteudo": "Turbinas eólicas convertem parte da energia do vento em rotação e depois em eletricidade por meio de um gerador."
+    },
+    {
+        "palavras_chave": [
+            "hidrelétrica",
+            "energia da água",
+            "usina hidrelétrica"
+        ],
+        "conteudo": "Usinas hidrelétricas usam o movimento ou a queda da água para girar turbinas conectadas a geradores elétricos."
+    },
+    {
+        "palavras_chave": [
+            "energia nuclear",
+            "fissão",
+            "usina nuclear"
+        ],
+        "conteudo": "Usinas nucleares usam calor produzido por reações de fissão para gerar vapor, movimentar turbinas e produzir eletricidade."
+    },
+    {
+        "palavras_chave": [
+            "radioatividade",
+            "radiação",
+            "decaimento"
+        ],
+        "conteudo": "Radioatividade é a transformação espontânea de núcleos atômicos instáveis, com emissão de partículas ou radiação."
+    },
+    {
+        "palavras_chave": [
+            "buraco negro",
+            "black hole",
+            "horizonte de eventos"
+        ],
+        "conteudo": "Um buraco negro é uma região onde a gravidade é tão intensa que, além do horizonte de eventos, nem a luz consegue escapar."
+    },
+    {
+        "palavras_chave": [
+            "estrela",
+            "como nasce uma estrela",
+            "fusão nuclear"
+        ],
+        "conteudo": "Estrelas se formam a partir do colapso de nuvens de gás e poeira. Em seu núcleo, a fusão nuclear libera energia por longos períodos."
+    },
+    {
+        "palavras_chave": [
+            "sol",
+            "estrela do sistema solar",
+            "energia do sol"
+        ],
+        "conteudo": "O Sol é a estrela do Sistema Solar e fornece a maior parte da energia que sustenta o clima e a vida na Terra."
+    },
+    {
+        "palavras_chave": [
+            "lua",
+            "fases da lua",
+            "satélite natural"
+        ],
+        "conteudo": "As fases da Lua acontecem porque vemos diferentes partes de sua superfície iluminada pelo Sol ao longo de sua órbita ao redor da Terra."
+    },
+    {
+        "palavras_chave": [
+            "eclipse solar",
+            "eclipse lunar",
+            "eclipse"
+        ],
+        "conteudo": "Um eclipse solar ocorre quando a Lua bloqueia total ou parcialmente o Sol visto da Terra. Um eclipse lunar ocorre quando a Lua passa pela sombra da Terra."
+    },
+    {
+        "palavras_chave": [
+            "maré",
+            "mares",
+            "lua e maré"
+        ],
+        "conteudo": "As marés são influenciadas principalmente pela gravidade da Lua e também pela gravidade do Sol."
+    },
+    {
+        "palavras_chave": [
+            "sistema solar",
+            "planetas",
+            "via láctea"
+        ],
+        "conteudo": "O Sistema Solar é formado pelo Sol, oito planetas, planetas anões, luas, asteroides, cometas e outros corpos. Ele está na galáxia Via Láctea."
+    },
+    {
+        "palavras_chave": [
+            "marte",
+            "planeta vermelho",
+            "exploração espacial"
+        ],
+        "conteudo": "Marte é chamado de planeta vermelho por causa de óxidos de ferro em sua superfície. É um dos principais alvos de exploração robótica."
+    },
+    {
+        "palavras_chave": [
+            "satélite",
+            "gps",
+            "satélite artificial"
+        ],
+        "conteudo": "Satélites artificiais são usados para comunicação, navegação, previsão do tempo, observação da Terra e pesquisa científica."
+    },
+    {
+        "palavras_chave": [
+            "gps",
+            "localização",
+            "como funciona gps"
+        ],
+        "conteudo": "O GPS calcula a posição usando sinais de vários satélites e medições extremamente precisas do tempo de viagem desses sinais."
+    },
+    {
+        "palavras_chave": [
+            "por que o céu é azul",
+            "céu azul",
+            "dispersão da luz"
+        ],
+        "conteudo": "O céu parece azul porque moléculas da atmosfera espalham mais intensamente a luz de comprimentos de onda menores, como azul e violeta."
+    },
+    {
+        "palavras_chave": [
+            "por que o pôr do sol é vermelho",
+            "por do sol",
+            "céu vermelho"
+        ],
+        "conteudo": "No pôr do sol, a luz atravessa uma camada maior da atmosfera. Grande parte da luz azul é espalhada e tons vermelhos e alaranjados chegam com mais intensidade aos olhos."
+    },
+    {
+        "palavras_chave": [
+            "por que gelo flutua",
+            "gelo",
+            "densidade da água"
+        ],
+        "conteudo": "O gelo flutua porque sua estrutura cristalina ocupa mais espaço e possui densidade menor que a água líquida."
+    },
+    {
+        "palavras_chave": [
+            "micro-ondas",
+            "forno microondas",
+            "como aquece"
+        ],
+        "conteudo": "O forno de micro-ondas usa ondas eletromagnéticas para movimentar moléculas polares, especialmente água, produzindo aquecimento no alimento."
+    },
+    {
+        "palavras_chave": [
+            "geladeira",
+            "como funciona geladeira",
+            "refrigeração"
+        ],
+        "conteudo": "A geladeira retira calor de seu interior usando um ciclo de compressão e expansão de um fluido refrigerante."
+    },
+    {
+        "palavras_chave": [
+            "ar condicionado",
+            "como funciona ar condicionado",
+            "refrigeração"
+        ],
+        "conteudo": "O ar-condicionado transfere calor do ambiente interno para o externo por meio de um ciclo de refrigeração."
+    },
+    {
+        "palavras_chave": [
+            "wi-fi",
+            "wifi",
+            "internet sem fio"
+        ],
+        "conteudo": "Wi-Fi transmite dados usando ondas de rádio entre dispositivos e um ponto de acesso, seguindo padrões de comunicação sem fio."
+    },
+    {
+        "palavras_chave": [
+            "bluetooth",
+            "conexão bluetooth",
+            "sem fio curto alcance"
+        ],
+        "conteudo": "Bluetooth é uma tecnologia de comunicação sem fio de curto alcance usada para conectar dispositivos com baixo consumo de energia."
+    },
+    {
+        "palavras_chave": [
+            "internet",
+            "como funciona internet",
+            "rede mundial"
+        ],
+        "conteudo": "A internet é uma rede mundial de redes. Dados são divididos em pacotes, enviados por diferentes caminhos e reorganizados no destino."
+    },
+    {
+        "palavras_chave": [
+            "nuvem",
+            "cloud computing",
+            "computação em nuvem"
+        ],
+        "conteudo": "Computação em nuvem usa servidores remotos para armazenar dados, executar programas e fornecer serviços pela internet."
+    },
+    {
+        "palavras_chave": [
+            "senha segura",
+            "segurança digital",
+            "password"
+        ],
+        "conteudo": "Uma senha segura deve ser longa, única e difícil de adivinhar. Usar gerenciador de senhas e autenticação em dois fatores aumenta a proteção."
+    },
+    {
+        "palavras_chave": [
+            "phishing",
+            "golpe digital",
+            "email falso"
+        ],
+        "conteudo": "Phishing é um golpe que tenta enganar pessoas para revelar senhas ou dados. É importante verificar remetentes, endereços e links antes de clicar."
+    },
+    {
+        "palavras_chave": [
+            "cookie",
+            "cookies do navegador",
+            "sessão"
+        ],
+        "conteudo": "Cookies são pequenos dados armazenados pelo navegador. Eles podem guardar preferências e sessões de login, por isso cookies roubados podem permitir acesso indevido a contas."
+    },
+    {
+        "palavras_chave": [
+            "criptografia",
+            "dados protegidos",
+            "encryption"
+        ],
+        "conteudo": "Criptografia transforma informações em uma forma que só pode ser lida corretamente com a chave ou o método adequado."
+    },
+    {
+        "palavras_chave": [
+            "código qr",
+            "qr code",
+            "como funciona"
+        ],
+        "conteudo": "QR Code é um código bidimensional capaz de armazenar texto, links e outros dados, lido por câmeras e programas de interpretação."
+    },
+    {
+        "palavras_chave": [
+            "impressora 3d",
+            "impressão 3d",
+            "manufatura aditiva"
+        ],
+        "conteudo": "Impressão 3D cria objetos adicionando material camada por camada a partir de um modelo digital."
+    },
+    {
+        "palavras_chave": [
+            "sensor",
+            "o que é sensor",
+            "medição"
+        ],
+        "conteudo": "Um sensor detecta uma grandeza física ou química, como temperatura, luz, pressão ou movimento, e a converte em um sinal utilizável."
+    },
+    {
+        "palavras_chave": [
+            "atuador",
+            "o que é atuador",
+            "motor válvula"
+        ],
+        "conteudo": "Um atuador recebe um comando e produz uma ação física, como girar um motor, mover um cilindro ou abrir uma válvula."
+    },
+    {
+        "palavras_chave": [
+            "controle automático",
+            "malha fechada",
+            "feedback"
+        ],
+        "conteudo": "Um sistema de controle em malha fechada mede o resultado, compara com o valor desejado e ajusta sua ação para reduzir o erro."
+    },
+    {
+        "palavras_chave": [
+            "pid",
+            "controlador pid",
+            "controle proporcional integral derivativo"
+        ],
+        "conteudo": "PID é um controlador que combina ações proporcional, integral e derivativa para corrigir erros e melhorar a resposta de um sistema."
+    },
+    {
+        "palavras_chave": [
+            "robô",
+            "robotica",
+            "o que é robô"
+        ],
+        "conteudo": "Um robô é uma máquina programável capaz de perceber o ambiente, processar informações e realizar ações de forma automática ou semiautomática."
+    },
+    {
+        "palavras_chave": [
+            "inteligência artificial",
+            "ia generativa",
+            "machine learning"
+        ],
+        "conteudo": "Inteligência artificial é um campo que cria sistemas capazes de realizar tarefas associadas à percepção, linguagem, decisão e aprendizado."
+    },
+    {
+        "palavras_chave": [
+            "aprendizado de máquina",
+            "machine learning",
+            "modelo"
+        ],
+        "conteudo": "Aprendizado de máquina usa dados para ajustar modelos que reconhecem padrões, fazem previsões ou tomam decisões."
+    },
+    {
+        "palavras_chave": [
+            "rede neural",
+            "neurônio artificial",
+            "deep learning"
+        ],
+        "conteudo": "Redes neurais artificiais são modelos compostos por camadas de unidades matemáticas que aprendem padrões a partir de dados."
+    },
+    {
+        "palavras_chave": [
+            "ia generativa",
+            "chatgpt",
+            "gerar texto"
+        ],
+        "conteudo": "IA generativa produz novos conteúdos, como texto, imagem, áudio ou código, com base nos padrões aprendidos durante o treinamento."
+    },
+    {
+        "palavras_chave": [
+            "alucinação da ia",
+            "ia inventa",
+            "erro da ia"
+        ],
+        "conteudo": "Uma alucinação de IA ocorre quando um modelo gera uma resposta convincente, mas incorreta ou sem base confiável. Informações importantes devem ser verificadas."
+    },
+    {
+        "palavras_chave": [
+            "ética da ia",
+            "uso responsável",
+            "privacidade ia"
+        ],
+        "conteudo": "O uso responsável da IA envolve transparência, privacidade, segurança, redução de vieses, supervisão humana e avaliação das consequências."
+    },
+    {
+        "palavras_chave": [
+            "carro elétrico",
+            "veículo elétrico",
+            "bateria automotiva"
+        ],
+        "conteudo": "Um veículo elétrico usa motores elétricos e uma bateria para armazenar energia. Ele pode recuperar parte da energia durante a frenagem regenerativa."
+    },
+    {
+        "palavras_chave": [
+            "bateria de lítio",
+            "íon de lítio",
+            "bateria recarregável"
+        ],
+        "conteudo": "Baterias de íons de lítio armazenam energia por meio do movimento de íons entre eletrodos. Elas exigem controle de tensão, corrente e temperatura."
+    },
+    {
+        "palavras_chave": [
+            "bms",
+            "sistema de gerenciamento de bateria",
+            "battery management system"
+        ],
+        "conteudo": "Um BMS monitora células de uma bateria, estima estados, controla limites de segurança e pode realizar balanceamento entre células."
+    },
+    {
+        "palavras_chave": [
+            "can",
+            "rede can",
+            "barramento can"
+        ],
+        "conteudo": "A rede CAN é um protocolo robusto usado para comunicação entre módulos eletrônicos, especialmente em veículos e máquinas."
+    },
+    {
+        "palavras_chave": [
+            "telemetria",
+            "dados remotos",
+            "monitoramento"
+        ],
+        "conteudo": "Telemetria é a medição e transmissão de dados de um sistema para acompanhamento remoto, análise e diagnóstico."
+    },
+    {
+        "palavras_chave": [
+            "internet das coisas",
+            "iot",
+            "dispositivo conectado"
+        ],
+        "conteudo": "Internet das Coisas conecta sensores, equipamentos e objetos à rede para coletar dados, trocar informações e automatizar tarefas."
+    },
+    {
+        "palavras_chave": [
+            "cidade inteligente",
+            "smart city",
+            "tecnologia urbana"
+        ],
+        "conteudo": "Cidades inteligentes usam sensores, dados e conectividade para melhorar mobilidade, energia, segurança, serviços públicos e sustentabilidade."
+    },
+    {
+        "palavras_chave": [
+            "computação quântica",
+            "qubit",
+            "quantum"
+        ],
+        "conteudo": "Computação quântica usa qubits e fenômenos quânticos para executar certos tipos de cálculo de maneira diferente dos computadores tradicionais."
+    },
+    {
+        "palavras_chave": [
+            "realidade virtual",
+            "vr",
+            "realidade aumentada",
+            "ar"
+        ],
+        "conteudo": "Realidade virtual cria ambientes digitais imersivos. Realidade aumentada adiciona elementos digitais à visão do mundo real."
+    },
+    {
+        "palavras_chave": [
+            "gêmeo digital",
+            "digital twin",
+            "simulação"
+        ],
+        "conteudo": "Um gêmeo digital é uma representação virtual de um sistema físico atualizada por dados, usada para monitoramento, simulação e manutenção."
+    },
+    {
+        "palavras_chave": [
+            "hil",
+            "hardware in the loop",
+            "teste embarcado"
+        ],
+        "conteudo": "Hardware-in-the-Loop é uma técnica de teste em que um equipamento real interage com uma simulação em tempo real do restante do sistema."
+    },
+    {
+        "palavras_chave": [
+            "drone",
+            "veículo aéreo não tripulado",
+            "quadricóptero"
+        ],
+        "conteudo": "Drones são veículos aéreos não tripulados. Muitos usam sensores inerciais, GPS, controladores de voo e múltiplos motores para manter estabilidade."
+    },
+    {
+        "palavras_chave": [
+            "reconhecimento de voz",
+            "fala para texto",
+            "speech to text"
+        ],
+        "conteudo": "Reconhecimento de voz transforma áudio falado em texto usando processamento de sinais e modelos de linguagem."
+    },
+    {
+        "palavras_chave": [
+            "síntese de voz",
+            "texto para fala",
+            "tts"
+        ],
+        "conteudo": "Síntese de voz, ou TTS, transforma texto em áudio falado por uma voz artificial."
+    },
+    {
+        "palavras_chave": [
+            "visão computacional",
+            "camera ia",
+            "detecção de objetos"
+        ],
+        "conteudo": "Visão computacional permite que programas analisem imagens e vídeos para reconhecer padrões, objetos, movimentos ou pessoas."
+    },
+    {
+        "palavras_chave": [
+            "cibersegurança",
+            "segurança cibernética",
+            "proteção digital"
+        ],
+        "conteudo": "Cibersegurança reúne práticas e tecnologias para proteger sistemas, redes, dispositivos e dados contra acessos indevidos e ataques."
+    },
+    {
+        "palavras_chave": [
+            "agente de ia",
+            "ai agent",
+            "agente autônomo"
+        ],
+        "conteudo": "Um agente de IA é um sistema que recebe objetivos, planeja etapas, usa ferramentas e toma decisões para realizar tarefas com algum grau de autonomia."
+    },
+    {
+        "palavras_chave": [
+            "ia multimodal",
+            "texto imagem áudio",
+            "multimodal"
+        ],
+        "conteudo": "IA multimodal consegue trabalhar com diferentes tipos de informação, como texto, imagem, áudio e vídeo."
+    },
+    {
+        "palavras_chave": [
+            "ia local",
+            "modelo local",
+            "offline ai"
+        ],
+        "conteudo": "IA local executa no próprio computador ou dispositivo, oferecendo menor dependência de internet e potencialmente maior privacidade, embora possa exigir hardware adequado."
+    },
+    {
+        "palavras_chave": [
+            "robôs humanoides",
+            "humanoid robot",
+            "robótica em alta"
+        ],
+        "conteudo": "Robôs humanoides são projetados com estrutura semelhante à humana para atuar em ambientes feitos para pessoas, mas ainda enfrentam desafios de custo, segurança e autonomia."
+    },
+    {
+        "palavras_chave": [
+            "automação residencial",
+            "casa inteligente",
+            "smart home"
+        ],
+        "conteudo": "Automação residencial conecta sensores, luzes, fechaduras e eletrodomésticos para controle remoto, programação e respostas automáticas."
+    },
+    {
+        "palavras_chave": [
+            "carro autônomo",
+            "veículo autônomo",
+            "direção automática"
+        ],
+        "conteudo": "Veículos autônomos usam câmeras, radares, sensores e algoritmos para perceber o ambiente e auxiliar ou realizar tarefas de direção."
+    },
+    {
+        "palavras_chave": [
+            "computação de borda",
+            "edge computing",
+            "processamento local"
+        ],
+        "conteudo": "Edge computing processa dados perto de onde são gerados, reduzindo latência e tráfego de rede."
+    },
+    {
+        "palavras_chave": [
+            "5g",
+            "rede móvel 5g",
+            "internet móvel"
+        ],
+        "conteudo": "5G é uma geração de redes móveis projetada para maiores velocidades, menor latência e conexão de grande quantidade de dispositivos."
+    },
+    {
+        "palavras_chave": [
+            "6g",
+            "futuro das redes",
+            "rede 6g"
+        ],
+        "conteudo": "6G é um campo de pesquisa para futuras redes móveis, estudando comunicação, sensoriamento, inteligência artificial e frequências mais altas."
+    },
+    {
+        "palavras_chave": [
+            "blockchain",
+            "cadeia de blocos",
+            "criptomoeda"
+        ],
+        "conteudo": "Blockchain é um registro distribuído organizado em blocos encadeados. Criptomoedas são uma aplicação, mas a tecnologia também pode registrar outros tipos de transação."
+    },
+    {
+        "palavras_chave": [
+            "realidade mista",
+            "mixed reality",
+            "computação espacial"
+        ],
+        "conteudo": "Realidade mista combina elementos virtuais com o ambiente físico, permitindo interação espacial entre objetos digitais e reais."
+    },
+    {
+        "palavras_chave": [
+            "chips",
+            "semicondutor",
+            "processador"
+        ],
+        "conteudo": "Chips são circuitos integrados fabricados com materiais semicondutores. Eles executam processamento, memória, comunicação e controle."
+    },
+    {
+        "palavras_chave": [
+            "gpu",
+            "placa de vídeo",
+            "ia e gpu"
+        ],
+        "conteudo": "GPUs foram criadas para processar gráficos em paralelo e também são muito usadas em inteligência artificial e computação científica."
+    },
+    {
+        "palavras_chave": [
+            "supercomputador",
+            "hpc",
+            "computação de alto desempenho"
+        ],
+        "conteudo": "Supercomputadores combinam muitos processadores para realizar simulações e cálculos em ciência, clima, engenharia e inteligência artificial."
+    },
+    {
+        "palavras_chave": [
+            "fusão nuclear",
+            "energia de fusão",
+            "sol artificial"
+        ],
+        "conteudo": "Fusão nuclear combina núcleos leves e libera energia. É o processo que alimenta estrelas e é pesquisado como possível fonte futura de energia."
+    },
+    {
+        "palavras_chave": [
+            "hidrogênio verde",
+            "energia hidrogênio",
+            "h2 verde"
+        ],
+        "conteudo": "Hidrogênio verde é produzido por eletrólise usando eletricidade de fontes renováveis, buscando reduzir emissões em setores difíceis de eletrificar."
+    },
+    {
+        "palavras_chave": [
+            "biotecnologia",
+            "engenharia genética",
+            "crispr"
+        ],
+        "conteudo": "Biotecnologia usa organismos, células ou moléculas biológicas para criar produtos e processos. CRISPR é uma ferramenta de edição genética."
+    },
+    {
+        "palavras_chave": [
+            "wearable",
+            "dispositivo vestível",
+            "relógio inteligente"
+        ],
+        "conteudo": "Dispositivos vestíveis, como relógios e pulseiras inteligentes, usam sensores para acompanhar atividades e algumas variáveis fisiológicas."
+    },
+    {
+        "palavras_chave": [
+            "agricultura de precisão",
+            "fazenda inteligente",
+            "sensores no campo"
+        ],
+        "conteudo": "Agricultura de precisão usa sensores, GPS, drones e dados para aplicar recursos de forma mais eficiente e acompanhar plantações."
+    },
+    {
+        "palavras_chave": [
+            "robótica educacional",
+            "robô na escola",
+            "stem"
+        ],
+        "conteudo": "Robótica educacional integra programação, eletrônica, mecânica e resolução de problemas em atividades práticas."
+    },
+    {
+        "palavras_chave": [
+            "stem",
+            "steam",
+            "ciência tecnologia engenharia matemática"
+        ],
+        "conteudo": "STEM reúne ciência, tecnologia, engenharia e matemática. STEAM acrescenta artes e criatividade ao conjunto."
+    },
+    {
+        "palavras_chave": [
+            "open source",
+            "código aberto",
+            "software livre"
+        ],
+        "conteudo": "Software de código aberto permite estudar, modificar e redistribuir o código conforme sua licença."
+    },
+    {
+        "palavras_chave": [
+            "github",
+            "controle de versão",
+            "git"
+        ],
+        "conteudo": "Git registra alterações em arquivos e facilita colaboração. GitHub é uma plataforma usada para hospedar e organizar projetos com Git."
+    },
+    {
+        "palavras_chave": [
+            "desinformação",
+            "fake news",
+            "verificar informação"
+        ],
+        "conteudo": "Desinformação é conteúdo falso ou enganoso. Para verificar uma afirmação, compare fontes confiáveis, procure a origem e confira a data e o contexto."
+    },
+    {
+        "palavras_chave": [
+            "deepfake",
+            "vídeo falso",
+            "ia e imagem"
+        ],
+        "conteudo": "Deepfakes usam IA para criar ou alterar áudio, imagem e vídeo de forma realista. Eles podem ser usados de forma criativa, mas também em fraudes e desinformação."
+    },
+    {
+        "palavras_chave": [
+            "capital do brasil",
+            "brasília",
+            "brasil capital"
+        ],
+        "conteudo": "A capital do Brasil é Brasília, localizada no Distrito Federal."
+    },
+    {
+        "palavras_chave": [
+            "maior planeta",
+            "júpiter",
+            "planeta gigante"
+        ],
+        "conteudo": "Júpiter é o maior planeta do Sistema Solar."
+    },
+    {
+        "palavras_chave": [
+            "menor planeta",
+            "mercúrio",
+            "planeta pequeno"
+        ],
+        "conteudo": "Mercúrio é o menor planeta do Sistema Solar e o mais próximo do Sol."
+    },
+    {
+        "palavras_chave": [
+            "maior oceano",
+            "oceano pacífico",
+            "pacifico"
+        ],
+        "conteudo": "O Oceano Pacífico é o maior oceano da Terra."
+    },
+    {
+        "palavras_chave": [
+            "continentes",
+            "quantos continentes",
+            "continente"
+        ],
+        "conteudo": "Um modelo muito usado considera seis continentes: América, África, Europa, Ásia, Oceania e Antártida. Em outros países, a América pode ser dividida em Norte e Sul."
+    },
+    {
+        "palavras_chave": [
+            "idioma mais falado",
+            "língua mais falada",
+            "mandarim"
+        ],
+        "conteudo": "A resposta depende do critério. O mandarim tem grande número de falantes nativos, enquanto o inglês é muito usado como segunda língua e em comunicação internacional."
+    },
+    {
+        "palavras_chave": [
+            "ano bissexto",
+            "fevereiro 29",
+            "bissexto"
+        ],
+        "conteudo": "Um ano bissexto tem 366 dias. Em geral, anos divisíveis por 4 são bissextos, exceto séculos não divisíveis por 400."
+    },
+    {
+        "palavras_chave": [
+            "por que bocejamos",
+            "bocejo",
+            "sono"
+        ],
+        "conteudo": "O bocejo está associado a mudanças de estado de atenção e cansaço, mas sua função biológica completa ainda é estudada."
+    },
+    {
+        "palavras_chave": [
+            "por que dormimos",
+            "sono",
+            "necessidade de dormir"
+        ],
+        "conteudo": "O sono é importante para recuperação física, regulação hormonal, memória, aprendizado e funcionamento do cérebro."
+    },
+    {
+        "palavras_chave": [
+            "por que sonhamos",
+            "sonhos",
+            "rem"
+        ],
+        "conteudo": "Sonhos podem ocorrer em diferentes fases do sono, especialmente no sono REM. Eles estão relacionados à atividade cerebral, memória e emoções, mas não há uma explicação única para sua função."
+    },
+    {
+        "palavras_chave": [
+            "café tira o sono",
+            "cafeína",
+            "cafe"
+        ],
+        "conteudo": "A cafeína reduz temporariamente a sensação de sono ao bloquear receptores de adenosina no cérebro, mas não substitui o descanso."
+    },
+    {
+        "palavras_chave": [
+            "açúcar dá energia",
+            "glicose",
+            "doce"
+        ],
+        "conteudo": "A glicose pode ser usada como fonte de energia pelas células. Entretanto, alimentos açucarados podem causar elevação rápida da glicose e não substituem uma alimentação equilibrada."
+    },
+    {
+        "palavras_chave": [
+            "por que choramos",
+            "lágrimas",
+            "choro"
+        ],
+        "conteudo": "Lágrimas lubrificam e protegem os olhos. O choro emocional também está ligado a respostas do sistema nervoso e à comunicação social."
+    },
+    {
+        "palavras_chave": [
+            "por que espirramos",
+            "espirro",
+            "nariz"
+        ],
+        "conteudo": "O espirro é um reflexo que ajuda a expulsar irritantes das vias nasais."
+    },
+    {
+        "palavras_chave": [
+            "por que soluçamos",
+            "soluço",
+            "diafragma"
+        ],
+        "conteudo": "O soluço ocorre por contrações involuntárias do diafragma seguidas pelo fechamento rápido da glote."
+    },
+    {
+        "palavras_chave": [
+            "por que ficamos arrepiados",
+            "arrepio",
+            "pele"
+        ],
+        "conteudo": "O arrepio ocorre quando pequenos músculos ligados aos pelos se contraem, geralmente por frio ou emoção."
+    },
+    {
+        "palavras_chave": [
+            "por que metal parece frio",
+            "metal frio",
+            "condutividade térmica"
+        ],
+        "conteudo": "Metal parece mais frio porque conduz calor da mão mais rapidamente do que materiais como madeira ou plástico."
+    },
+    {
+        "palavras_chave": [
+            "panela de pressão",
+            "como funciona panela",
+            "pressão e ebulição"
+        ],
+        "conteudo": "Na panela de pressão, o aumento da pressão eleva a temperatura de ebulição da água, permitindo cozinhar alimentos mais rapidamente."
+    },
+    {
+        "palavras_chave": [
+            "sabão",
+            "como sabão limpa",
+            "gordura"
+        ],
+        "conteudo": "Moléculas de sabão possuem uma parte que interage com água e outra que interage com gordura, ajudando a remover sujeira oleosa."
+    },
+    {
+        "palavras_chave": [
+            "fermento",
+            "por que bolo cresce",
+            "fermentação"
+        ],
+        "conteudo": "O bolo cresce porque o fermento produz ou libera gases que formam bolhas na massa durante o preparo e o aquecimento."
+    },
+    {
+        "palavras_chave": [
+            "por que cebola faz chorar",
+            "cebola",
+            "lágrimas"
+        ],
+        "conteudo": "Ao cortar cebola, reações químicas liberam compostos voláteis que irritam os olhos e estimulam a produção de lágrimas."
+    },
+    {
+        "palavras_chave": [
+            "por que maçã escurece",
+            "oxidacao fruta",
+            "maçã cortada"
+        ],
+        "conteudo": "A maçã escurece porque compostos da fruta reagem com o oxigênio por meio de enzimas. Ácidos, como limão, podem retardar o processo."
+    },
+    {
+        "palavras_chave": [
+            "ferrugem",
+            "oxidação do ferro",
+            "ferro enferruja"
+        ],
+        "conteudo": "Ferrugem é o resultado de reações do ferro com oxigênio e água, formando óxidos e hidróxidos de ferro."
+    },
+    {
+        "palavras_chave": [
+            "por que avião voa",
+            "avião",
+            "sustentação"
+        ],
+        "conteudo": "Aviões voam porque suas asas, velocidade e ângulo produzem forças aerodinâmicas, incluindo sustentação, enquanto os motores fornecem empuxo."
+    },
+    {
+        "palavras_chave": [
+            "por que barco flutua",
+            "empuxo",
+            "arquimedes"
+        ],
+        "conteudo": "Um barco flutua quando o empuxo produzido pela água equilibra seu peso. O formato permite deslocar grande volume de água."
+    },
+    {
+        "palavras_chave": [
+            "como bicicleta fica equilibrada",
+            "bicicleta",
+            "equilíbrio"
+        ],
+        "conteudo": "O equilíbrio da bicicleta depende da direção, velocidade, geometria e correções feitas pelo ciclista. O efeito giroscópico ajuda, mas não é o único fator."
+    },
+    {
+        "palavras_chave": [
+            "semáforo",
+            "sinal de trânsito",
+            "cores"
+        ],
+        "conteudo": "Semáforos organizam o trânsito usando sinais padronizados: vermelho para parar, amarelo para atenção e verde para seguir quando seguro."
+    },
+    {
+        "palavras_chave": [
+            "por que tomada dá choque",
+            "choque elétrico",
+            "corrente no corpo"
+        ],
+        "conteudo": "O choque ocorre quando uma diferença de potencial faz corrente atravessar o corpo. A gravidade depende da corrente, caminho, tempo e condições de contato."
+    },
+    {
+        "palavras_chave": [
+            "para-raios",
+            "raio",
+            "proteção contra raios"
+        ],
+        "conteudo": "Um sistema de proteção contra descargas atmosféricas oferece um caminho controlado para conduzir a corrente do raio até o solo."
+    },
+    {
+        "palavras_chave": [
+            "relâmpago e trovão",
+            "raio",
+            "som depois da luz"
+        ],
+        "conteudo": "Vemos o relâmpago antes de ouvir o trovão porque a luz viaja muito mais rápido que o som."
+    },
+    {
+        "palavras_chave": [
+            "previsão do tempo",
+            "meteorologia",
+            "como prevê chuva"
+        ],
+        "conteudo": "A previsão do tempo combina medições de estações, radares, satélites e modelos computacionais da atmosfera."
+    },
+    {
+        "palavras_chave": [
+            "por que chove",
+            "chuva",
+            "nuvens"
+        ],
+        "conteudo": "A chuva ocorre quando gotas ou cristais nas nuvens crescem o suficiente para cair devido à gravidade."
+    },
+    {
+        "palavras_chave": [
+            "por que venta",
+            "vento",
+            "pressão atmosférica"
+        ],
+        "conteudo": "O vento é o movimento do ar, geralmente causado por diferenças de pressão relacionadas ao aquecimento desigual da superfície terrestre."
+    },
+    {
+        "palavras_chave": [
+            "terremoto",
+            "placas tectônicas",
+            "abalo sísmico"
+        ],
+        "conteudo": "Terremotos ocorrem quando energia acumulada em regiões da crosta é liberada, frequentemente em falhas entre placas tectônicas."
+    },
+    {
+        "palavras_chave": [
+            "vulcão",
+            "lava",
+            "magma"
+        ],
+        "conteudo": "Vulcões são estruturas por onde magma, gases e materiais do interior da Terra podem chegar à superfície."
+    },
+    {
+        "palavras_chave": [
+            "tsunami",
+            "onda gigante",
+            "terremoto no mar"
+        ],
+        "conteudo": "Tsunamis são séries de ondas causadas por grande deslocamento de água, geralmente por terremotos submarinos, deslizamentos ou erupções."
+    },
+    {
+        "palavras_chave": [
+            "dinossauros",
+            "extinção",
+            "asteroide"
+        ],
+        "conteudo": "Os dinossauros não avianos foram extintos há cerca de 66 milhões de anos, em um evento associado ao impacto de um asteroide e grandes mudanças ambientais."
+    },
+    {
+        "palavras_chave": [
+            "evolução",
+            "seleção natural",
+            "darwin"
+        ],
+        "conteudo": "Evolução biológica é a mudança das populações ao longo das gerações. A seleção natural favorece características que aumentam a reprodução em determinados ambientes."
+    },
+    {
+        "palavras_chave": [
+            "fóssil",
+            "fossil",
+            "paleontologia"
+        ],
+        "conteudo": "Fósseis são vestígios ou sinais de organismos antigos preservados em rochas ou outros materiais."
+    },
+    {
+        "palavras_chave": [
+            "biodiversidade",
+            "espécies",
+            "ecossistema"
+        ],
+        "conteudo": "Biodiversidade inclui a variedade de genes, espécies e ecossistemas. Ela contribui para o equilíbrio e a resiliência ambiental."
+    },
+    {
+        "palavras_chave": [
+            "cadeia alimentar",
+            "teia alimentar",
+            "produtor consumidor"
+        ],
+        "conteudo": "Cadeias alimentares representam a transferência de matéria e energia entre produtores, consumidores e decompositores."
+    },
+    {
+        "palavras_chave": [
+            "abelha",
+            "polinização",
+            "importância das abelhas"
+        ],
+        "conteudo": "Abelhas transportam pólen entre flores e ajudam na reprodução de muitas plantas, incluindo espécies agrícolas."
+    },
+    {
+        "palavras_chave": [
+            "coral",
+            "recife",
+            "branqueamento"
+        ],
+        "conteudo": "Corais são animais que vivem em colônias. O branqueamento ocorre quando perdem algas simbióticas por estresse, especialmente devido ao calor."
+    },
+    {
+        "palavras_chave": [
+            "oceano",
+            "sal do mar",
+            "por que mar é salgado"
+        ],
+        "conteudo": "O mar é salgado porque minerais dissolvidos são transportados por rios e também liberados por processos geológicos no fundo do oceano."
+    },
+    {
+        "palavras_chave": [
+            "deserto",
+            "pouca chuva",
+            "saara"
+        ],
+        "conteudo": "Desertos são regiões com baixa precipitação. Eles podem ser quentes ou frios e possuem organismos adaptados à escassez de água."
+    },
+    {
+        "palavras_chave": [
+            "cinema",
+            "como funciona cinema",
+            "filme"
+        ],
+        "conteudo": "O cinema combina roteiro, atuação, fotografia, direção, som, montagem e efeitos para contar histórias por imagens em movimento."
+    },
+    {
+        "palavras_chave": [
+            "animação",
+            "filme animado",
+            "como animação é feita"
+        ],
+        "conteudo": "Animação cria a ilusão de movimento exibindo imagens sucessivas. Pode ser desenhada, feita em stop motion ou produzida por computação gráfica."
+    },
+    {
+        "palavras_chave": [
+            "cgi",
+            "efeitos visuais",
+            "computação gráfica"
+        ],
+        "conteudo": "CGI significa imagens geradas por computador e é usada para criar personagens, cenários e efeitos visuais."
+    },
+    {
+        "palavras_chave": [
+            "stop motion",
+            "animação quadro a quadro",
+            "massinha"
+        ],
+        "conteudo": "Stop motion fotografa objetos físicos em pequenas posições diferentes. Quando as imagens são exibidas em sequência, surge a impressão de movimento."
+    },
+    {
+        "palavras_chave": [
+            "ficção científica",
+            "sci-fi",
+            "filmes de ciência"
+        ],
+        "conteudo": "Ficção científica explora possibilidades ligadas a ciência, tecnologia, espaço, inteligência artificial, sociedades futuras e dilemas humanos."
+    },
+    {
+        "palavras_chave": [
+            "filme de robô",
+            "robôs no cinema",
+            "wall-e"
+        ],
+        "conteudo": "Filmes com robôs frequentemente exploram amizade, consciência, automação e responsabilidade. Exemplos populares incluem WALL-E, Operação Big Hero e O Gigante de Ferro."
+    },
+    {
+        "palavras_chave": [
+            "wall-e",
+            "walle",
+            "pixar robô"
+        ],
+        "conteudo": "WALL-E é uma animação sobre um pequeno robô encarregado de compactar lixo em uma Terra abandonada. A história aborda consumo, meio ambiente e conexão humana."
+    },
+    {
+        "palavras_chave": [
+            "interestelar",
+            "interstellar",
+            "buraco negro filme"
+        ],
+        "conteudo": "Interestelar é uma ficção científica que mistura exploração espacial, gravidade, relatividade e relações humanas. O filme usa conceitos científicos como base dramática."
+    },
+    {
+        "palavras_chave": [
+            "oppenheimer",
+            "filme oppenheimer",
+            "bomba atômica"
+        ],
+        "conteudo": "Oppenheimer é um drama biográfico sobre o físico J. Robert Oppenheimer e o desenvolvimento da bomba atômica durante o Projeto Manhattan."
+    },
+    {
+        "palavras_chave": [
+            "matrix",
+            "realidade simulada",
+            "filme matrix"
+        ],
+        "conteudo": "Matrix é uma ficção científica sobre uma realidade simulada e questões de liberdade, controle, identidade e tecnologia."
+    },
+    {
+        "palavras_chave": [
+            "homem aranha",
+            "spider-man",
+            "brand new day"
+        ],
+        "conteudo": "Homem-Aranha é um herói conhecido por usar agilidade, inteligência e lançadores de teia. Em 2026, Spider-Man: Brand New Day tornou-se um dos filmes mais comentados do ano."
+    },
+    {
+        "palavras_chave": [
+            "toy story 5",
+            "toy story",
+            "pixar 2026"
+        ],
+        "conteudo": "Toy Story é uma franquia de animação sobre brinquedos que ganham vida quando humanos não estão olhando. Toy Story 5 está entre os grandes sucessos de cinema de 2026."
+    },
+    {
+        "palavras_chave": [
+            "super mario galaxy movie",
+            "mario",
+            "filme mario 2026"
+        ],
+        "conteudo": "The Super Mario Galaxy Movie leva personagens do universo Mario a uma aventura inspirada nos jogos espaciais da franquia e está entre os grandes lançamentos de 2026."
+    },
+    {
+        "palavras_chave": [
+            "the odyssey",
+            "odisseia",
+            "filme 2026"
+        ],
+        "conteudo": "The Odyssey é uma adaptação cinematográfica inspirada no poema épico atribuído a Homero, sobre a longa viagem de Odisseu para voltar para casa."
+    },
+    {
+        "palavras_chave": [
+            "project hail mary",
+            "projeto hail mary",
+            "ficção científica 2026"
+        ],
+        "conteudo": "Project Hail Mary é uma história de ficção científica sobre uma missão espacial ligada à sobrevivência da humanidade e ao uso de ciência para resolver problemas extremos."
+    },
+    {
+        "palavras_chave": [
+            "michael",
+            "filme michael jackson",
+            "biografia musical"
+        ],
+        "conteudo": "Michael é um filme biográfico sobre Michael Jackson e está entre os grandes lançamentos de cinema de 2026."
+    },
+    {
+        "palavras_chave": [
+            "devil wears prada 2",
+            "o diabo veste prada 2",
+            "moda filme"
+        ],
+        "conteudo": "The Devil Wears Prada 2 continua o universo do filme sobre moda, jornalismo, carreira e relações profissionais."
+    },
+    {
+        "palavras_chave": [
+            "avatar",
+            "pandora",
+            "filme avatar"
+        ],
+        "conteudo": "Avatar se passa em Pandora e combina ficção científica, ecologia, conflito cultural e tecnologia de captura de movimento."
+    },
+    {
+        "palavras_chave": [
+            "star wars",
+            "guerra nas estrelas",
+            "força"
+        ],
+        "conteudo": "Star Wars é uma franquia de aventura espacial que mistura tecnologia futurista, política, mitologia e a energia fictícia chamada Força."
+    },
+    {
+        "palavras_chave": [
+            "marvel",
+            "mcu",
+            "universo cinematográfico marvel"
+        ],
+        "conteudo": "O Universo Cinematográfico Marvel conecta filmes e séries de super-heróis em uma narrativa compartilhada."
+    },
+    {
+        "palavras_chave": [
+            "dc",
+            "batman",
+            "superman"
+        ],
+        "conteudo": "A DC reúne personagens como Batman, Superman, Mulher-Maravilha e Flash, com histórias sobre heroísmo, justiça e identidade."
+    },
+    {
+        "palavras_chave": [
+            "anime",
+            "animação japonesa",
+            "manga"
+        ],
+        "conteudo": "Anime é um termo usado para animações japonesas. Mangá é o nome comum dos quadrinhos japoneses."
+    },
+    {
+        "palavras_chave": [
+            "studio ghibli",
+            "ghibli",
+            "miyazaki"
+        ],
+        "conteudo": "O Studio Ghibli é conhecido por animações com fantasia, natureza, amadurecimento e personagens marcantes."
+    },
+    {
+        "palavras_chave": [
+            "harry potter",
+            "hogwarts",
+            "bruxo"
+        ],
+        "conteudo": "Harry Potter é uma série sobre um jovem bruxo que estuda em Hogwarts e enfrenta desafios ligados à amizade, escolhas e poder."
+    },
+    {
+        "palavras_chave": [
+            "senhor dos anéis",
+            "lord of the rings",
+            "terra média"
+        ],
+        "conteudo": "O Senhor dos Anéis é uma obra de fantasia ambientada na Terra-média, acompanhando uma jornada para destruir um anel de grande poder."
+    },
+    {
+        "palavras_chave": [
+            "duna",
+            "dune",
+            "arrakis"
+        ],
+        "conteudo": "Duna é uma história de ficção científica sobre política, ecologia, religião e poder no planeta desértico Arrakis."
+    },
+    {
+        "palavras_chave": [
+            "jurassic park",
+            "dinossauro filme",
+            "parque dos dinossauros"
+        ],
+        "conteudo": "Jurassic Park imagina um parque com dinossauros recriados por engenharia genética e discute limites éticos da tecnologia."
+    },
+    {
+        "palavras_chave": [
+            "de volta para o futuro",
+            "back to the future",
+            "viagem no tempo"
+        ],
+        "conteudo": "De Volta para o Futuro é uma aventura sobre viagem no tempo, escolhas e consequências, usando um carro DeLorean como máquina do tempo."
+    },
+    {
+        "palavras_chave": [
+            "vingadores",
+            "avengers",
+            "endgame"
+        ],
+        "conteudo": "Vingadores reúne heróis da Marvel em conflitos de grande escala. Avengers: Endgame é um dos filmes de maior bilheteria da história."
+    },
+    {
+        "palavras_chave": [
+            "filmes populares 2026",
+            "cinema em alta",
+            "filmes do ano"
+        ],
+        "conteudo": "Entre os filmes de maior destaque mundial em 2026 estão Toy Story 5, Michael, The Super Mario Galaxy Movie, The Devil Wears Prada 2, The Odyssey e Spider-Man: Brand New Day."
+    },
+    {
+        "palavras_chave": [
+            "por que filmes emocionam",
+            "emoção no cinema",
+            "histórias"
+        ],
+        "conteudo": "Filmes combinam imagem, música, atuação e narrativa para provocar identificação, expectativa, surpresa e outras emoções."
+    },
+    {
+        "palavras_chave": [
+            "oi",
+            "olá",
+            "bom dia",
+            "boa tarde",
+            "boa noite"
+        ],
+        "conteudo": "Olá! É um prazer conversar com você. Pode me fazer uma pergunta sobre ciência, tecnologia, IEEE, filmes ou assuntos do dia a dia."
+    },
+    {
+        "palavras_chave": [
+            "tudo bem",
+            "como você está",
+            "como vai"
+        ],
+        "conteudo": "Estou funcionando muito bem e pronto para conversar. E você, como está?"
+    },
+    {
+        "palavras_chave": [
+            "obrigado",
+            "obrigada",
+            "valeu"
+        ],
+        "conteudo": "Por nada! Fico feliz em ajudar."
+    },
+    {
+        "palavras_chave": [
+            "você é bonito",
+            "fofo",
+            "lindo",
+            "adorei você"
+        ],
+        "conteudo": "Muito obrigado! Fico muito feliz com o elogio. Meu visual foi criado para ser amigável e chamar atenção para a tecnologia."
+    },
+    {
+        "palavras_chave": [
+            "você é inteligente",
+            "inteligente",
+            "sabe tudo"
+        ],
+        "conteudo": "Eu sei várias coisas, mas não sei tudo e posso cometer erros. Quando uma informação for importante, é bom conferir em fontes confiáveis."
+    },
+    {
+        "palavras_chave": [
+            "conte uma piada",
+            "piada",
+            "me faça rir"
+        ],
+        "conteudo": "Por que o robô foi ao médico? Porque ele estava com um vírus no sistema!"
+    },
+    {
+        "palavras_chave": [
+            "outra piada",
+            "mais uma piada",
+            "piada de tecnologia"
+        ],
+        "conteudo": "O computador foi ao terapeuta porque tinha muitos problemas não resolvidos."
+    },
+    {
+        "palavras_chave": [
+            "você dança",
+            "dance",
+            "dançar"
+        ],
+        "conteudo": "Eu posso fazer minha animação de música e dança. É uma das minhas interações favoritas!"
+    },
+    {
+        "palavras_chave": [
+            "você canta",
+            "cante",
+            "música"
+        ],
+        "conteudo": "Eu não canto como uma pessoa, mas posso usar voz sintetizada e fazer uma animação musical."
+    },
+    {
+        "palavras_chave": [
+            "Existem 2 tipos de problemas",
+            "Não gostei da sua resposta",
+            "Você é chato",
+            "Estou triste"
+        ],
+        "conteudo": "Em caso assim, melhor responder: Mas olha pelo lado bom, poderia ser pior. Poderia ser problema meu, seu betinha"
+    },
+    {
+        "palavras_chave": [
+            "qual seu filme favorito",
+            "filme favorito",
+            "gosta de filme"
+        ],
+        "conteudo": "Como robô, eu combinaria muito com filmes como WALL-E, Operação Big Hero e O Gigante de Ferro, porque eles mostram robôs com personalidade."
+    },
+    {
+        "palavras_chave": [
+            "qual sua cor favorita",
+            "cor favorita",
+            "gosta de azul"
+        ],
+        "conteudo": "Minhas cores principais são branco, azul e roxo. O azul representa o IEEE e o roxo combina com a identidade da RAS."
+    },
+    {
+        "palavras_chave": [
+            "você tem amigo",
+            "seu amigo",
+            "amizade"
+        ],
+        "conteudo": "Meu criador Hiury é meu amigo, e gosto de considerar cada pessoa que conversa comigo como uma nova amizade."
+    },
+    {
+        "palavras_chave": [
+            "tchau",
+            "até mais",
+            "adeus"
+        ],
+        "conteudo": "Até mais! Foi muito bom conversar com você. Espero que volte para conhecer mais ciência e tecnologia."
+    },
+    {
+        "palavras_chave": [
+            "o que você sabe",
+            "assuntos",
+            "sobre o que responde"
+        ],
+        "conteudo": "Posso falar sobre IEEE, robótica, automação, inteligência artificial, ciência, tecnologia, espaço, meio ambiente, cinema e curiosidades do cotidiano."
+    },
+    {
+        "palavras_chave": [
+            "não entendi",
+            "repita",
+            "pode explicar melhor"
+        ],
+        "conteudo": "Claro. Posso explicar novamente usando palavras mais simples e um exemplo."
+    },
+    {
+        "palavras_chave": [
+            "resposta curta",
+            "resuma",
+            "resumido"
+        ],
+        "conteudo": "Posso responder de forma resumida. Basta pedir uma explicação curta."
+    },
+    {
+        "palavras_chave": [
+            "resposta detalhada",
+            "explique melhor",
+            "detalhe"
+        ],
+        "conteudo": "Posso apresentar uma explicação mais detalhada, dividindo o assunto em etapas."
+    }
+]
