@@ -1,35 +1,21 @@
 """
-CÉREBRO DO ROBÔ (versão com IA LOCAL)
-=======================================
-A base de dados local é SEMPRE consultada primeiro, automaticamente, para
-cada pergunta -- o modelo local não precisa "decidir" chamar essa consulta,
-o que evita que ele responda com prioridades genéricas (ex: identidade)
-ignorando a base. O modelo só decide UMA coisa: se o que veio da base (ou
-o que ele já sabe) é suficiente, ou se precisa acionar a internet (via API).
+CÉREBRO DO ROBÔ (versão com IA LOCAL + BUSCA NA INTERNET PRIMÁRIA)
+==================================================================
+A busca na internet (DuckDuckGo, sem chave de API) é a FONTE PRIMÁRIA de
+informação para cada pergunta. O modelo local (Ollama) só decide UMA coisa:
+como sintetizar a resposta e qual emoção usar. Se a internet falhar (rede
+fora do ar, bloqueio/rate-limit do DuckDuckGo, etc.), o sistema cai
+automaticamente para a base de conhecimento local (base_conhecimento.json)
+como fallback.
+
+O Ollama continua sendo o "cérebro" que gera a fala, então a personalidade
+e as emoções funcionam exatamente como antes.
 
 Instalação necessária:
     1. Instalar o Ollama: https://ollama.com/download
-    2. Baixar um modelo com suporte a tool calling:
-           ollama pull llama3.1:8b
-    3. pip install ollama google-genai edge-tts playsound==1.2.2
-
-Configuração necessária (só é usada quando o cérebro local decide buscar na internet):
-    Defina a variável de ambiente GEMINI_API_KEY com sua chave gratuita do Google AI Studio
-    (https://aistudio.google.com/apikey -- não precisa de cartão de crédito).
-
---------------------------------------------------------------------------------------
-NOTAS DESTA REVISÃO (corrige o bug de "não gera resposta ao buscar na internet"):
---------------------------------------------------------------------------------------
-1. A GEMINI_API_KEY agora é validada no início do programa, com um aviso claro no
-   console caso não esteja definida (em vez de falhar silenciosamente lá na frente).
-2. Os argumentos de tool_call às vezes vêm como string JSON em vez de dict,
-   dependendo da versão do pacote `ollama` -- isso agora é tratado.
-3. Toda chamada de ferramenta (inclusive a busca no Gemini) está protegida por
-   try/except, com mensagens de erro específicas impressas no console, então se
-   algo falhar você vai VER o motivo no terminal em vez de só não receber áudio.
-4. Depois que a ferramenta roda, o resultado é reinjetado na conversa e o modelo
-   é chamado de novo SEM oferecer a ferramenta de novo (evita loop de tool call
-   repetido indefinidamente com alguns modelos locais).
+    2. Baixar um modelo com suporte a geração de texto:
+            ollama pull llama3.1:8b
+    3. pip install ollama duckduckgo-search edge-tts playsound==1.2.2
 """
 
 import os
@@ -37,9 +23,7 @@ import json
 import asyncio
 import uuid
 import ollama
-from google import genai
-from google.genai import types
-import edge_tts
+from duckduckgo_search import DDGS
 from playsound import playsound
 
 # =========================================================
@@ -60,13 +44,12 @@ PERSONALIDADE = """
 Você é o cérebro de um robô assistente físico. Regras:
 - Respostas curtas (no máximo 2-3 frases), pois serão faladas em voz alta por um robô.
 - Tom simpático, direto, sem formalidade excessiva.
-- Você SEMPRE recebe, junto da pergunta, um trecho chamado "Informação da base de dados local".
-  Se esse trecho responder à pergunta (inclusive perguntas sobre você mesmo, como quem te criou,
-  seu nome, ou sua origem), USE ESSA INFORMAÇÃO como verdade absoluta -- ignore qualquer suposição
-  que você teria naturalmente sobre ser "apenas um modelo de IA genérico".
-- Só use a ferramenta buscar_na_internet se a informação da base disser claramente que nada foi
-  encontrado E você também não souber responder com confiança.
-- Nunca invente informação.
+- Você SEMPRE recebe, junto da pergunta, um trecho chamado "Informação disponível".
+  Essa informação vem PRINCIPALMENTE de uma busca na internet (DuckDuckGo) e, quando
+  a internet não está disponível, vem da base de dados local. Trate esse trecho como
+  verdade absoluta e base para a resposta -- ignore suposições genéricas que você teria
+  naturalmente sobre ser "apenas um modelo de IA".
+- Nunca invente informação que não esteja no trecho fornecido.
 - Ao dar a resposta FINAL (não ao pedir uma ferramenta), termine SEMPRE com uma linha extra
   no formato "EMOCAO: <nome>", escolhendo o nome que melhor combina com a resposta, dentre:
   Feliz, Confuso, Alerta, Apaixonado, Empolgado, Entediado, Erro, Musica, Zangado, Acenando.
@@ -77,18 +60,12 @@ Você é o cérebro de um robô assistente físico. Regras:
 
 CAMINHO_BASE_DADOS = "base_conhecimento.json"
 
-MAX_ITERACOES_FERRAMENTAS = 3  # evita loop infinito caso o modelo insista em pedir ferramentas
-
 
 def verificar_configuracao():
-    """Checagem simples na inicialização, pra avisar cedo se algo essencial
-    está faltando (evita descobrir isso só quando a busca na internet falhar)."""
-    if not os.environ.get("GEMINI_API_KEY"):
-        print(
-            "[cerebro][AVISO] A variável de ambiente GEMINI_API_KEY não está definida. "
-            "A busca na internet vai falhar até você configurá-la "
-            "(https://aistudio.google.com/apikey)."
-        )
+    """Checagem simples na inicialização. A busca na internet (DuckDuckGo) não
+    exige chave de API, então não há segredos obrigatórios a validar aqui."""
+    print("[cerebro] Busca na internet via DuckDuckGo (sem chave de API).")
+    print("[cerebro] Certifique-se de que o Ollama está rodando e o modelo está baixado.")
 
 
 def extrair_emocao(texto_bruto: str):
@@ -128,8 +105,8 @@ def carregar_base_dados():
 
 
 def consultar_base_dados(pergunta: str) -> str:
-    """Busca por palavras-chave na base de dados local. Chamada automaticamente
-    para TODA pergunta, antes de envolver o modelo -- não é mais uma tool opcional."""
+    """Busca por palavras-chave na base de dados local. Usado como FALLBACK
+    quando a busca na internet não retorna nada ou falha."""
     base = carregar_base_dados()
     pergunta_lower = pergunta.lower()
 
@@ -146,183 +123,92 @@ def consultar_base_dados(pergunta: str) -> str:
     return "\n\n".join(trechos_encontrados)
 
 
-def buscar_na_internet(pergunta: str) -> str:
+def buscar_na_internet(pergunta: str) -> str | None:
     """
-    Ferramenta acionada pelo modelo LOCAL quando ele decide que precisa de internet.
-    Usa a API gratuita do Gemini (Google AI Studio), com busca no Google habilitada
-    (grounding), só nesse caso específico, e devolve a resposta pronta pro modelo local repassar.
+    FONTE PRIMÁRIA de informação. Busca na internet via DuckDuckGo (sem chave
+    de API). Retorna um texto concatenado com trechos relevantes, ou None se
+    nada foi encontrado ou ocorreu uma falha (rede, rate-limit, etc.).
 
-    Protegida por try/except: qualquer falha (chave ausente/inválida, rede fora do
-    ar, quota excedida, etc.) é registrada no console e devolve uma mensagem curta
-    em vez de deixar a exceção subir e travar o fluxo inteiro.
+    Em caso de None, o chamador deve usar a base de dados local como fallback.
     """
-    print("[cerebro] Acionando busca na internet (Gemini)...")
-
-    if not os.environ.get("GEMINI_API_KEY"):
-        print("[cerebro][ERRO] GEMINI_API_KEY não configurada.")
-        return "Não consigo buscar na internet agora porque a chave de API não está configurada."
-
+    print("[cerebro] Acionando busca na internet (DuckDuckGo)...")
     try:
-        cliente_nuvem = genai.Client()  # usa GEMINI_API_KEY do ambiente
-
-        resposta = cliente_nuvem.models.generate_content(
-            model="gemini-2.5-flash",
-            contents=pergunta,
-            config=types.GenerateContentConfig(
-                system_instruction="Responda de forma curta e direta (1-4 frases), em português.",
-                tools=[types.Tool(google_search=types.GoogleSearch())]
-            )
+        ddgs = DDGS(timeout=10)
+        resultados = ddgs.text(
+            pergunta,
+            region="wt-wt",
+            safesearch="moderate",
+            backend="html",
+            max_results=5,
         )
 
-        texto = (resposta.text or "").strip()
-        return texto if texto else "Não consegui encontrar essa informação na internet."
+        trechos = []
+        for r in (resultados or []):
+            titulo = r.get("title", "")
+            corpo = r.get("body", "")
+            if titulo or corpo:
+                trechos.append(f"{titulo}. {corpo}".strip())
+
+        texto = "\n\n".join(trechos).strip()
+        return texto or None
 
     except Exception as erro:
-        print("[cerebro][ERRO] Falha na busca via Gemini:", repr(erro))
-        return "Tive um problema para buscar isso na internet agora. Pode tentar de novo mais tarde?"
+        print("[cerebro][ERRO] Falha na busca DuckDuckGo:", repr(erro))
+        return None
 
 
 # =========================================================
-# 2. FERRAMENTA DISPONÍVEL PRO MODELO LOCAL (só a internet agora)
-# =========================================================
-
-FERRAMENTAS_LOCAIS = [
-    {
-        "type": "function",
-        "function": {
-            "name": "buscar_na_internet",
-            "description": (
-                "Busca a resposta na internet através de uma IA externa conectada. "
-                "Use SOMENTE se a informação da base de dados local (já fornecida no "
-                "contexto) disser que nada foi encontrado, e você também não souber "
-                "responder com confiança."
-            ),
-            "parameters": {
-                "type": "object",
-                "properties": {
-                    "pergunta": {
-                        "type": "string",
-                        "description": "A pergunta original do usuário."
-                    }
-                },
-                "required": ["pergunta"]
-            }
-        }
-    }
-]
-
-FUNCOES_DISPONIVEIS = {
-    "buscar_na_internet": buscar_na_internet,
-}
-
-
-def _normalizar_argumentos(argumentos):
-    """Alguns provedores/versões do pacote `ollama` retornam os argumentos da
-    tool call como string JSON em vez de dict. Isso normaliza os dois casos."""
-    if isinstance(argumentos, str):
-        try:
-            return json.loads(argumentos)
-        except json.JSONDecodeError:
-            print("[cerebro][ERRO] Argumentos da ferramenta vieram em formato inesperado:", repr(argumentos))
-            return {}
-    return argumentos or {}
-
-
-# =========================================================
-# 3. LÓGICA PRINCIPAL: CONVERSA COM O MODELO LOCAL + TOOL CALLING
+# 2. LÓGICA PRINCIPAL: INTERNET PRIMÁRIA -> OLLAMA SINTETIZA
 # =========================================================
 
 def cerebro_responder(pergunta_usuario: str):
     """
-    1. Consulta a base de dados local automaticamente (sempre).
-    2. Manda a pergunta + esse contexto pro modelo local.
-    3. O modelo responde direto, ou aciona buscar_na_internet se precisar.
+    1. Busca na internet (DuckDuckGo) -- FONTE PRIMÁRIA, sempre tentada.
+    2. Se a web falhar/vier vazia, usa a base de dados local (fallback).
+    3. Manda a pergunta + esse contexto pro modelo local (Ollama), que
+       sintetiza a resposta e escolhe a emoção.
     Retorna uma tupla (texto_resposta, nome_emocao).
     """
-    print("[cerebro] Consultando base de dados local...")
-    contexto_base = consultar_base_dados(pergunta_usuario)
-    print("[cerebro] Resultado da base:", contexto_base[:120])
+    contexto_web = buscar_na_internet(pergunta_usuario)
 
-    # Só oferece a ferramenta de busca na internet como opção se a base de dados
-    # REALMENTE não tiver encontrado nada -- assim o modelo não pode "escolher errado"
-    # e ignorar uma informação que já está disponível.
-    base_encontrou_algo = not contexto_base.startswith("Nada encontrado")
-    ferramentas_disponiveis = [] if base_encontrou_algo else FERRAMENTAS_LOCAIS
+    if contexto_web:
+        contexto = contexto_web
+        print("[cerebro] Contexto obtido da internet (fonte primária).")
+    else:
+        contexto = consultar_base_dados(pergunta_usuario)
+        print("[cerebro] Web indisponível; usando base local como fallback.")
 
     mensagens = [
         {"role": "system", "content": PERSONALIDADE},
         {"role": "user", "content": (
             f"Pergunta do usuário: {pergunta_usuario}\n\n"
-            f"Informação da base de dados local:\n{contexto_base}"
+            f"Informação disponível:\n{contexto}"
         )}
     ]
 
-    for tentativa in range(MAX_ITERACOES_FERRAMENTAS):
-        print(f"[cerebro] Chamando modelo local ({MODELO_LOCAL})... tentativa {tentativa + 1}")
+    try:
+        resposta = ollama.chat(model=MODELO_LOCAL, messages=mensagens)
+    except Exception as erro:
+        print("[cerebro][ERRO] Falha ao chamar o modelo local via Ollama:", repr(erro))
+        return "Desculpa, tive um problema para pensar agora. Pode tentar de novo?", "Erro"
 
-        try:
-            resposta = ollama.chat(
-                model=MODELO_LOCAL,
-                messages=mensagens,
-                tools=ferramentas_disponiveis
-            )
-        except Exception as erro:
-            print("[cerebro][ERRO] Falha ao chamar o modelo local via Ollama:", repr(erro))
-            return "Desculpa, tive um problema para pensar agora. Pode tentar de novo?", "Erro"
+    texto_bruto = (resposta["message"].get("content") or "").strip()
 
-        mensagem = resposta["message"]
-        chamadas_ferramentas = mensagem.get("tool_calls")
+    # Proteção: se o modelo devolver algo vazio ou um JSON cru, usa uma resposta
+    # padrão em vez de mandar isso pro TTS (que quebraria com "No audio was received").
+    if not texto_bruto or texto_bruto.startswith("{"):
+        print("[cerebro] Resposta do modelo veio vazia ou mal formatada:", repr(texto_bruto))
+        return "Desculpa, não consegui pensar em uma resposta agora. Pode repetir a pergunta?", "Confuso"
 
-        if not chamadas_ferramentas:
-            print("[cerebro] Resposta final recebida do modelo local.")
-            texto_bruto = (mensagem.get("content") or "").strip()
+    texto_final, emocao = extrair_emocao(texto_bruto)
+    if not texto_final:
+        return "Desculpa, não consegui pensar em uma resposta agora. Pode repetir a pergunta?", "Confuso"
 
-            # Proteção: se o modelo devolver algo vazio ou um JSON cru (sinal de que
-            # ele tentou uma tool_call mas não formatou certo), usa uma resposta padrão
-            # em vez de mandar isso pro TTS (o que quebraria com "No audio was received").
-            if not texto_bruto or texto_bruto.startswith("{"):
-                print("[cerebro] Resposta do modelo veio vazia ou mal formatada:", repr(texto_bruto))
-                return "Desculpa, não consegui pensar em uma resposta agora. Pode repetir a pergunta?", "Confuso"
-
-            texto_final, emocao = extrair_emocao(texto_bruto)
-            if not texto_final:
-                return "Desculpa, não consegui pensar em uma resposta agora. Pode repetir a pergunta?", "Confuso"
-
-            return texto_final, emocao
-
-        mensagens.append(mensagem)
-
-        # Depois de rodar a(s) ferramenta(s) desta rodada, não oferece a ferramenta
-        # de novo -- evita o modelo pedir buscar_na_internet em loop.
-        ferramentas_disponiveis = []
-
-        for chamada in chamadas_ferramentas:
-            nome_funcao = chamada["function"]["name"]
-            argumentos = _normalizar_argumentos(chamada["function"].get("arguments"))
-            print(f"[cerebro] Modelo pediu a ferramenta: {nome_funcao}({argumentos})")
-
-            funcao = FUNCOES_DISPONIVEIS.get(nome_funcao)
-
-            if not funcao:
-                resultado = f"Ferramenta desconhecida: {nome_funcao}"
-            else:
-                try:
-                    resultado = funcao(**argumentos)
-                except TypeError as erro:
-                    print("[cerebro][ERRO] Argumentos inválidos para a ferramenta:", repr(erro))
-                    resultado = "Não consegui usar essa ferramenta com os dados recebidos."
-                except Exception as erro:
-                    print("[cerebro][ERRO] Falha inesperada ao executar a ferramenta:", repr(erro))
-                    resultado = "Tive um problema ao usar essa ferramenta agora."
-
-            mensagens.append({"role": "tool", "content": resultado})
-
-    print("[cerebro] Limite de tentativas atingido.")
-    return "Desculpa, não consegui elaborar uma resposta completa agora.", "Confuso"
+    return texto_final, emocao
 
 
 # =========================================================
-# 4. TEXTO -> ÁUDIO (edge-tts)
+# 3. TEXTO -> ÁUDIO (edge-tts)
 # =========================================================
 
 VOZ_ROBO = "pt-BR-AntonioNeural"  # troque para "pt-BR-FranciscaNeural" se preferir voz feminina
@@ -362,7 +248,7 @@ def falar(texto: str, arquivo_saida: str = None):
 
 
 # =========================================================
-# 5. FLUXO COMPLETO (exemplo de uso isolado)
+# 4. FLUXO COMPLETO (exemplo de uso isolado)
 # =========================================================
 
 def processar_pergunta(pergunta_usuario: str):

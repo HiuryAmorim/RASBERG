@@ -1,0 +1,20 @@
+# RASBERG - Requirements
+# Dependencias de terceiros (versoes fixadas para reprodutibilidade, Python 3.10+).
+
+# Instalacao:
+#   pip install -r requirements.txt
+#   playwright install
+#   ollama pull llama3.1:8b
+
+# Passos adicionais (fora do pip):
+# - Microsoft Edge: necessario para captacao de voz via ChatGPT.
+# - Busca na internet: DuckDuckGo, SEM chave de API.
+
+PySide6==6.11.2
+playwright==1.62.0
+requests==2.34.2
+psutil==7.2.2
+ollama==0.6.2
+duckduckgo-search==8.1.1
+edge-tts==7.2.8
+playsound==1.2.2
